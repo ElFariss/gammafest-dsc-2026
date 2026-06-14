@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+jupyterlab
+nbformat
+tqdm
+Pillow
+imageio
+xgboost
+catboost
+torch
