@@ -19,11 +19,11 @@ The original raw `train.csv` and `test.csv` files are not present in this snapsh
 
 Recommended order for a clean rerun:
 
-1. Run `white_nests_full_historical_eda.ipynb` to verify the data shape and temporal coverage.
-2. Run `white_nests_validation_framework.ipynb` to verify the AW-MAE implementation and validation protocol.
-3. Run `DSC26227_White Nests Association_Notebook.ipynb` for feature construction, candidate model training, and prediction generation.
-4. Run `white_nests_pipeline_timeframe_ablation.ipynb` after candidate predictions exist to compare full pipeline behavior across years and sparse timeframes.
-5. Run `white_nests_high_dimensional_model_visualization.ipynb` only after the required prediction/error artifacts are available.
+1. Run `notebooks/white_nests_full_historical_eda.ipynb` to verify the data shape and temporal coverage.
+2. Run `notebooks/white_nests_validation_framework.ipynb` to verify the AW-MAE implementation and validation protocol.
+3. Run `notebooks/DSC26227_White Nests Association_Notebook.ipynb` for feature construction, candidate model training, and prediction generation.
+4. Run `notebooks/white_nests_pipeline_timeframe_ablation.ipynb` after candidate predictions exist to compare full pipeline behavior across years and sparse timeframes.
+5. Run `notebooks/white_nests_high_dimensional_model_visualization.ipynb` only after the required prediction/error artifacts are available.
 
 ## Validation Discipline
 

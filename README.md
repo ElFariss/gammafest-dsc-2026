@@ -2,7 +2,12 @@
 
 This repository contains the preserved research artifacts for the White Nests Association football score prediction pipeline. The project studies a long-horizon temporal forecasting problem: historical football matches are used to predict later match scorelines under a distribution shift between older training seasons and more modern test seasons.
 
-The report used as the narrative source for this repository is [DSC26227_White Nests Assocation_Laporan.pdf](<DSC26227_White Nests Assocation_Laporan.pdf>). The executable evidence is kept in the notebooks listed below.
+## Competition Result
+
+![Gammafest 2026 Most Creative Approach certificate](assets/gammafest_2026_most_creative_approach_certificate.png)
+
+- Selected as Top 5 Finalist out of 298 teams in a Kaggle-style football score prediction competition.
+- Received Honorable Mention for "Most Creative Approach" among finalist teams.
 
 ## Research Objective
 
@@ -69,23 +74,22 @@ flowchart LR
 
 | Artifact | Purpose |
 | --- | --- |
-| [DSC26227_White Nests Assocation_Laporan.pdf](<DSC26227_White Nests Assocation_Laporan.pdf>) | Final report reference used to reconstruct this repository narrative. |
-| [DSC26227_White Nests Association_Notebook.ipynb](<DSC26227_White Nests Association_Notebook.ipynb>) | Main modeling notebook with high-dimensional feature expansion and model training workflow. |
-| [white_nests_validation_framework.ipynb](white_nests_validation_framework.ipynb) | Validation notebook covering temporal holdout, grouped OOF prediction, AW-MAE, MAE/RMSE, exact-score accuracy, log-loss, calibration, and segment diagnostics. |
-| [white_nests_pipeline_timeframe_ablation.ipynb](white_nests_pipeline_timeframe_ablation.ipynb) | Pipeline-level ablation by year/timeframe, including sparse minima/maxima analysis. |
-| [white_nests_full_historical_eda.ipynb](white_nests_full_historical_eda.ipynb) | Full historical EDA covering train/test year distribution, tournament mix, scoreline behavior, world-cup-related views, regions, and country/team history. |
-| [white_nests_eda_reasoning.ipynb](white_nests_eda_reasoning.ipynb) | EDA reasoning notebook used to connect raw data behavior to routing decisions. |
-| [white_nests_high_dimensional_model_visualization.ipynb](white_nests_high_dimensional_model_visualization.ipynb) | Static and animated visualizations of high-dimensional model behavior. |
+| [notebooks/DSC26227_White Nests Association_Notebook.ipynb](<notebooks/DSC26227_White Nests Association_Notebook.ipynb>) | Main modeling notebook with high-dimensional feature expansion and model training workflow. |
+| [notebooks/white_nests_validation_framework.ipynb](notebooks/white_nests_validation_framework.ipynb) | Validation notebook covering temporal holdout, grouped OOF prediction, AW-MAE, MAE/RMSE, exact-score accuracy, log-loss, calibration, and segment diagnostics. |
+| [notebooks/white_nests_pipeline_timeframe_ablation.ipynb](notebooks/white_nests_pipeline_timeframe_ablation.ipynb) | Pipeline-level ablation by year/timeframe, including sparse minima/maxima analysis. |
+| [notebooks/white_nests_full_historical_eda.ipynb](notebooks/white_nests_full_historical_eda.ipynb) | Full historical EDA covering train/test year distribution, tournament mix, scoreline behavior, world-cup-related views, regions, and country/team history. |
+| [notebooks/white_nests_eda_reasoning.ipynb](notebooks/white_nests_eda_reasoning.ipynb) | EDA reasoning notebook used to connect raw data behavior to routing decisions. |
+| [notebooks/white_nests_high_dimensional_model_visualization.ipynb](notebooks/white_nests_high_dimensional_model_visualization.ipynb) | Static and animated visualizations of high-dimensional model behavior. |
+| [assets/gammafest_2026_most_creative_approach_certificate.png](assets/gammafest_2026_most_creative_approach_certificate.png) | Certificate documenting the Most Creative Approach honorable mention. |
 | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | Practical notes for rerunning and interpreting the artifacts. |
 | [requirements.txt](requirements.txt) | Minimal Python dependency list for local notebook execution. |
 
 ## Recommended Reading Order
 
-1. Read the report PDF for the competition-facing summary.
-2. Open `white_nests_full_historical_eda.ipynb` to understand temporal drift, tournament concentration, and scoreline distribution.
-3. Open `white_nests_validation_framework.ipynb` to inspect the validation framework and metric implementation.
-4. Open `white_nests_pipeline_timeframe_ablation.ipynb` to compare pipeline behavior across years and sparse segments.
-5. Use `DSC26227_White Nests Association_Notebook.ipynb` as the main training and prediction workflow when the original data files are available.
+1. Open `notebooks/white_nests_full_historical_eda.ipynb` to understand temporal drift, tournament concentration, and scoreline distribution.
+2. Open `notebooks/white_nests_validation_framework.ipynb` to inspect the validation framework and metric implementation.
+3. Open `notebooks/white_nests_pipeline_timeframe_ablation.ipynb` to compare pipeline behavior across years and sparse segments.
+4. Use `notebooks/DSC26227_White Nests Association_Notebook.ipynb` as the main training and prediction workflow when the original data files are available.
 
 ## Reproducibility Notes
 
